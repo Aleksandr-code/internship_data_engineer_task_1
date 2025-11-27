@@ -4,6 +4,7 @@ How to run:
 1) Clone repository `git clone`
 2) Install dependecies: `pip install`
 3) Edit `env.py`
+   
     ```
     host = 'MySQL-8.0'
     port = 3306
@@ -11,7 +12,9 @@ How to run:
     password = ''
     database = 'task1_data'
     ```
-4) Run sql `sql\books_table_create.sql` to create the books database, or write in the RDBMS:
+    
+5) Run sql `sql\books_table_create.sql` to create the books database, or write in the RDBMS:
+   
     ```
     CREATE TABLE `books` (
         `id` bigint unsigned NOT NULL,
@@ -24,5 +27,6 @@ How to run:
         PRIMARY KEY (`id`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
     ```
-5) Run project `python main.py` for loading data in db
-6) Run sql `sql\books_summary_years_count_avgprice.sql` in the RDBMS for create summary table
+    
+7) Run project `python main.py` for loading data in db
+8) Run sql `sql\books_summary_years_count_avgprice.sql` in the RDBMS for create summary table
