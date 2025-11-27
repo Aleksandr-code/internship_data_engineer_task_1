@@ -1,7 +1,7 @@
 CREATE TABLE `books_summary_years_count_avgprice`(
 	`year` varchar(4) DEFAULT NULL,
 	`book_count` int(12) DEFAULT NULL,
-	`avg_price` int(12) DEFAULT NULL
+	`avg_price` DECIMAL(12,2) DEFAULT NULL
 );
 
 INSERT INTO `books_summary_years_count_avgprice` (`year`, `book_count`, `avg_price`)
